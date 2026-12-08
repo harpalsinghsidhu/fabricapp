@@ -18,7 +18,7 @@ Window.clearcolor = (0.05, 0.05, 0.07, 1)
 # Put NotoSansGurmukhi-Regular.ttf next to main.py for Punjabi text;
 # without it the shopkeeper speaks in Roman Punjabi (no empty boxes).
 FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "NotoSansGurmukhi-Regular.ttf")
-HAS = os.path.exists(FONT)
+HAS = False
 LINES = {  # key: (Gurmukhi, Roman)
     "hi": ("ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ ਜੀ!", "Sat Sri Akal ji!"),
     "sold": ("ਧੰਨਵਾਦ ਜੀ, ਫੇਰ ਆਇਓ!", "Dhanwaad ji, fer aayio!"),
